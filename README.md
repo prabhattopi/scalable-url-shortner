@@ -33,8 +33,8 @@ This project was engineered to solve classic distributed system challenges, incl
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/yourusername/scalable-url-shortener.git](https://github.com/yourusername/scalable-url-shortener.git)
-   cd scalable-url-shortener
+   git clone [https://github.com/prabhattopi/scalable-url-shortner.git](https://github.com/prabhattopi/scalable-url-shortner.git)
+   cd scalable-url-shortner
    ```
 2. Install dependencies:
    ```bash
